@@ -1,30 +1,41 @@
-**Student:** Liz Fellinger 
-Course: GIST 604B - Open Source GIS  
-Module 1: Open Source Infrastructure & Workflows  
-Assignment 1: GitHub Repository Management  
-University of Arizona  
+# Liz Fellinger – GIS Portfolio
 
-## Learning Goals
-In this assignment, I'm learning:
-- GitHub repository management and organization
-- Professional documentation with Markdown
-- Writing and running Python scripts
-- Using GitHub Codespaces as a cloud development environment
-- Practicing the Git workflow (stage → commit → push)
-- Understanding how open source projects use Issues for collaboration
+## About
+Liz Fellinger is a second-year Master’s student at the University of Arizona, majoring in Geographic Information Science Technologies with a Geospatial Data Science Specialization. She currently works as a GIS Technician on a contract supporting the Department of Defense, applying geospatial technology to real-world projects and data analysis. She holds a Bachelor of Science in Meteorology and is a certified drone pilot, bringing a multidisciplinary background in atmospheric science, geospatial analysis, and remote sensing.
 
-## Repository Purpose
-This repository demonstrates GitHub skills including:
-- Creating and organizing a professional project structure
-- Writing clear technical documentation
-- Executing Python code in GitHub Codespaces
-- Using Git for version control
-- Creating labeled Issues to model collaborative workflows
+## Projects
+Portfolio Website: https://sites.google.com/arizona.edu/elizabeth-fellinger-portfolio/welcome
 
-## Repository Structure
-- `docs/` - documentation
-- `scripts/` - Python scripts
+## Skills
+Programming & Data:   
+- Python(Matplotlib, GeoCAT, xarray, Seaborn, Metpy, Pandas)  
+- SQL   
+- Arcade  
+- R   
+- C++   
+- Linux OS/Unix   
+- Matlab  
+- JavaScript  
 
-## Usage
-To run the hello script:
-python scripts/hello.py
+Geospatial & Visualization:   
+- Esri ArcGIS Pro  
+- ArcGIS Online Applications  
+- Survey123   
+- ModelBuilder  
+- GeoDa  
+- Pix4D  
+- CloudCompare  
+- QGIS  
+- ArcMap   
+- MAX   
+- JMP   
+- Tableau   
+
+Tools & Platforms:   
+- Microsoft Suite  
+- Adobe Creative Suite   
+- ENPS   
+- Wordpress   
+- Canva   
+
+Certifications: FAA Part 107, FEMA IS-271.A, Skywarn Spotter 
