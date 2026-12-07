@@ -4,7 +4,7 @@
 Liz Fellinger is a second-year Master’s student at the University of Arizona, majoring in Geographic Information Science Technologies with a Geospatial Data Science Specialization. She currently works as a GIS Technician on a contract supporting the Department of Defense, applying geospatial technology to real-world projects and data analysis. She holds a Bachelor of Science in Meteorology and is a certified drone pilot, bringing a multidisciplinary background in atmospheric science, geospatial analysis, and remote sensing.
 
 ## Projects
-Portfolio Website: https://sites.google.com/arizona.edu/elizabeth-fellinger-portfolio/welcome
+Cartography Portfolio Website: https://sites.google.com/arizona.edu/elizabeth-fellinger-portfolio/welcome
 
 ## Skills
 Programming & Data:   
